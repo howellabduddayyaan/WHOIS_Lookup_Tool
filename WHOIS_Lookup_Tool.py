@@ -15,7 +15,7 @@ def clean(value):
 
 print("\n=== WHOIS Lookup Tool ===\n")
 
-domain = input("Enter a domain (e.g. google.com): ")
+domain = input("Enter a domain (e.g. tryhackme.com): ")
 
 # _________________________________________________________________________________________________
 

@@ -1,0 +1,55 @@
+Popular Websites
+
+google.com
+microsoft.com
+apple.com
+amazon.com
+github.com
+stackoverflow.com
+python.org
+wikipedia.org
+reddit.com
+netflix.com
+gov.za
+news24.com
+takealot.com
+
+# _________________________________________________________________________________________________
+
+Cybersecurity Companies
+
+kaspersky.com
+bitdefender.com
+eset.com
+crowdstrike.com
+rapid7.com
+tenable.com
+hackthebox.com
+tryhackme.com
+offsec.com
+
+# _________________________________________________________________________________________________
+
+Technology Companies
+
+openai.com
+intel.com
+amd.com
+nvidia.com
+oracle.com
+ibm.com
+cloudflare.com
+mozilla.org
+ubuntu.com
+kali.org
+
+# _________________________________________________________________________________________________
+
+Banking Companies
+
+absa.co.za
+standardbank.co.za
+fnb.co.za
+capitecbank.co.za
+
+# _________________________________________________________________________________________________
