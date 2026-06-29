@@ -4,6 +4,11 @@
 
 import whois
 
+def clean(value):
+    if isinstance(value, list):
+        return value[0]
+    return value
+
 print("\n=== WHOIS Lookup Tool ===\n")
 
 domain = input("Enter a domain (e.g. google.com): ")
@@ -14,7 +19,7 @@ try:
 
     info = whois.whois(domain)
 
-    print("\n=== WHOIS Information ===\n")
+    print("\n=== Information ===\n")
 
     print("Domain Name :", info.domain_name)
     print("Registrar   :", info.registrar)
